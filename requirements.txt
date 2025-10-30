@@ -1,0 +1,26 @@
+# Requirements for Syrian Refugee Analysis Scripts
+
+tweepy==4.14.0
+
+# GDELT and data processing
+google-cloud-bigquery==3.11.4
+pandas==2.0.3
+numpy==1.24.3
+
+# Web scraping and parsing
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Sentiment analysis (optional)
+textblob==0.17.1
+vaderSentiment==3.3.2
+
+# Data visualization (optional)
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.16.1
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
